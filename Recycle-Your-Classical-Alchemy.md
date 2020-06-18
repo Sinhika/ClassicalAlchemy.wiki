@@ -20,9 +20,9 @@ Material: **Pulchrum Bronze** ........ Recycles into: Large Pulchrum Bronze Chun
 Catalyst: coal / charcoal ........ Second item: gravel block  
 Recyclable items: sword, pickaxe, axe, shovel  
 
-Material: Tomb Bronze ............ Recycles into: Large Tomb Bronze Chunk  
+Material: **Tomb Bronze** ............ Recycles into: Large Tomb Bronze Chunk  
 Catalyst: rotten flesh ........... Second item: gravel block  
-Recyclable items: helm, chest plate, leggings, boots, sword, pickaxe, axe, shovel, hoe  
+Recyclable items: helm, _chest plate, leggings_, boots, sword, pickaxe, axe, shovel, hoe  
 
 Items in _Italics_ produce two items, but require two input items.  
 
